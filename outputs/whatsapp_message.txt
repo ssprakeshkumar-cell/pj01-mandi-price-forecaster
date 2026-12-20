@@ -16,6 +16,8 @@ TEST MESSAGE: built from SAMPLE data, not real prices.
   Mandi, week to 20 Dec: Rs 12-14/kg
   Shop price, same week: about Rs 20-22/kg
   Mandi, week to 10 Jan: Rs 11-13/kg
+  Tomato spoils fast: use this for menu planning.
 
+Your vendor's rate is likely to move the same way.
 Ranges show where the price is likely to fall 8 times out of 10. Forecasts can be wrong.
 Reply STOP to leave this list.

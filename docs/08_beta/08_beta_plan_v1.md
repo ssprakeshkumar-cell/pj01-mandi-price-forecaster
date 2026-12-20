@@ -12,7 +12,7 @@ This writes `08_beta_report_SYNTHETIC_v1.md`. Use it to practise the analysis an
 ## Recruitment: invite about 120 people to get about 100 who join
 | Segment | Invite | Where (decision #9) |
 | --- | --- | --- |
-| Restaurants, dhabas, hotels | 40 | In-person visits around Amritsar; IIM Amritsar contacts |
+| Restaurants and dhabas first; hotels only if places remain (lower priority, decision #14) | 40 | In-person visits around Amritsar; IIM Amritsar contacts |
 | Campus mess and hostel purchasers | 5 | IIM Amritsar mess committee |
 | Households and families | 40 | Batchmates' families, friends, referrals |
 | Students | 20 | IIM Amritsar batch groups |

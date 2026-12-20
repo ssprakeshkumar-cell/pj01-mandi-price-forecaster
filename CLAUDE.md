@@ -4,8 +4,9 @@ Claude Code reads this file at the start of every session in this repo. Keep it 
 
 ## What this project is
 Daily (next 7 days) and weekly (next 1–4 weeks) price forecasts for onion, potato and tomato in Amritsar
-mandis, with a likely price range. Main users: restaurants, dhabas and hotels. Secondary: households, students,
-traders, vendors. Households see shop (retail) prices; businesses see mandi prices. Channels: Streamlit web app
+mandis, with a likely price range. Main users: dhabas, restaurants, the campus mess and vendors
+(provisional, decision #14: from SYNTHETIC practice interviews). Secondary: households, students. Lower priority:
+hotels and app-first households. Households see shop (retail) prices; businesses see mandi prices. Channels: Streamlit web app
 plus a weekly WhatsApp message (sent by hand from a WhatsApp Business broadcast list). Budget: Rs 0.
 
 ## How to run (Windows, Anaconda)
