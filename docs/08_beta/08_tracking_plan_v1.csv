@@ -1,0 +1,7 @@
+event,when_it_fires,properties,purpose,implemented_in,status
+app_opened,First page load of a browser session,distinct_id (random 12-character code),Count activated users and return visits,app/streamlit_app.py session_id(),Built (needs MIXPANEL_TOKEN)
+forecast_viewed,User changes vegetable / audience / view,"commodity, audience, view",Which vegetables and views matter; household vs business usage,app/streamlit_app.py,Built (needs MIXPANEL_TOKEN)
+feedback_clicked,User taps Give feedback,—,Feedback intent,Not trackable with a plain link (Streamlit limitation); count form submissions instead,Not built
+whatsapp_sent,Owner sends the weekly broadcast,"week, recipients",Reach,Manual entry in 08_feedback_log_v1.csv,Manual
+whatsapp_reply,A user replies to the broadcast,"segment, sentiment, mentions purchase change (Y/N)",North Star evidence,Manual entry in 08_feedback_log_v1.csv,Manual
+survey_completed,Day 7 / day 21 survey submitted,All survey answers,"Sean Ellis, NPS, changed timing, willingness to pay",Google Forms export,Manual

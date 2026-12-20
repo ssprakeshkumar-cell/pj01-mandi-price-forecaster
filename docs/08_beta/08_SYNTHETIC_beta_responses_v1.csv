@@ -1,0 +1,101 @@
+response_id,data_label,segment,recruited_via,channel,activated,active_week1,active_week2,active_week3,active_week4,active_weeks,app_sessions,most_viewed,view_preferred,changed_purchase_timing,est_monthly_saving_rs,satisfaction_1_5,trust_1_5,nps_0_10,sean_ellis,preferred_unit,willingness_to_pay_rs_month,top_request,comment
+S001,SYNTHETIC,restaurant_dhaba,in-person visit,both,True,True,False,True,True,3,6,Onion,weekly,yes,658,4.0,4.0,7.0,very disappointed,kg,0,Link to order from an app,The range makes it believable
+S002,SYNTHETIC,restaurant_dhaba,in-person visit,whatsapp,True,True,True,False,True,3,5,Onion,weekly,yes,1096,4.0,3.0,5.0,somewhat disappointed,quintal,49,Daily WhatsApp alert,Weekly is enough for me
+S003,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,True,True,True,True,True,4,3,Tomato,weekly,no,0,4.0,3.0,5.0,somewhat disappointed,quintal,499,Daily WhatsApp alert,Sometimes the shop price is different
+S004,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,True,True,False,True,False,2,8,Tomato,daily,yes,696,3.0,3.0,5.0,somewhat disappointed,kg,0,Link to order from an app,Sometimes the shop price is different
+S005,SYNTHETIC,restaurant_dhaba,in-person visit,whatsapp,True,True,True,True,True,4,4,Onion,weekly,yes,405,4.0,2.0,8.0,very disappointed,kg,0,Mandi arrivals info,I check it every Monday before ordering
+S006,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S007,SYNTHETIC,restaurant_dhaba,referral,web,True,True,False,False,False,1,3,Tomato,weekly,no,0,3.0,1.0,2.0,somewhat disappointed,quintal,49,Mandi arrivals info,Would like kg prices for my shop area
+S008,SYNTHETIC,restaurant_dhaba,IIM network,both,True,True,True,True,False,3,4,Tomato,weekly,yes,1481,3.0,3.0,6.0,somewhat disappointed,kg,99,Nothing / fine as is,Would like kg prices for my shop area
+S009,SYNTHETIC,restaurant_dhaba,in-person visit,web,False,False,False,False,False,0,0,Onion,daily,,0,,,,did not use,quintal,0,,
+S010,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,True,True,True,True,True,4,3,Onion,weekly,yes,1102,4.0,3.0,6.0,very disappointed,quintal,0,Estimate of money saved,I check it every Monday before ordering
+S011,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,True,True,True,True,True,4,5,Onion,weekly,yes,1235,5.0,5.0,5.0,very disappointed,kg,0,Estimate of money saved,Good to see where tomato is going
+S012,SYNTHETIC,restaurant_dhaba,referral,whatsapp,False,False,False,False,False,0,0,Tomato,daily,,0,,,,did not use,quintal,0,,
+S013,SYNTHETIC,restaurant_dhaba,in-person visit,whatsapp,False,False,False,False,False,0,0,Tomato,weekly,,0,,,,did not use,kg,0,,
+S014,SYNTHETIC,restaurant_dhaba,IIM network,both,True,True,True,True,True,4,5,Onion,weekly,no,0,2.0,2.0,4.0,somewhat disappointed,quintal,49,Daily WhatsApp alert,Weekly is enough for me
+S015,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,False,False,False,False,False,0,0,Onion,daily,,0,,,,did not use,quintal,0,,
+S016,SYNTHETIC,restaurant_dhaba,IIM network,both,True,True,True,False,True,3,5,Potato,daily,yes,644,4.0,3.0,9.0,very disappointed,quintal,49,Link to order from an app,The range makes it believable
+S017,SYNTHETIC,restaurant_dhaba,in-person visit,both,True,True,True,False,True,3,5,Potato,daily,yes,916,5.0,3.0,10.0,very disappointed,kg,0,Link to order from an app,Helped me buy onion before the jump
+S018,SYNTHETIC,restaurant_dhaba,referral,both,True,True,True,False,True,3,5,Potato,daily,yes,1186,4.0,3.0,9.0,very disappointed,quintal,0,Hindi or Punjabi messages,The range makes it believable
+S019,SYNTHETIC,restaurant_dhaba,referral,web,True,True,True,False,False,2,5,Onion,daily,no,0,3.0,2.0,0.0,not disappointed,kg,49,Mandi arrivals info,My vendor fixes the price anyway
+S020,SYNTHETIC,restaurant_dhaba,in-person visit,whatsapp,True,True,False,False,True,2,6,Onion,weekly,yes,1326,2.0,5.0,3.0,somewhat disappointed,quintal,0,Estimate of money saved,Useful but I still ask my vendor
+S021,SYNTHETIC,restaurant_dhaba,in-person visit,whatsapp,True,True,True,False,False,2,8,Onion,daily,no,0,3.0,4.0,8.0,somewhat disappointed,kg,0,"More vegetables (green chilli, garlic, ginger)",Would like kg prices for my shop area
+S022,SYNTHETIC,restaurant_dhaba,IIM network,both,True,True,True,True,True,4,3,Potato,weekly,yes,837,4.0,4.0,9.0,very disappointed,quintal,199,Hindi or Punjabi messages,Helped me buy onion before the jump
+S023,SYNTHETIC,restaurant_dhaba,referral,whatsapp,True,True,True,True,False,3,1,Tomato,weekly,no,0,3.0,2.0,5.0,somewhat disappointed,quintal,0,Daily WhatsApp alert,Sometimes the shop price is different
+S024,SYNTHETIC,restaurant_dhaba,in-person visit,web,True,True,True,False,False,2,9,Tomato,weekly,yes,1215,3.0,5.0,7.0,very disappointed,kg,0,Nothing / fine as is,Helped me buy onion before the jump
+S025,SYNTHETIC,restaurant_dhaba,referral,both,True,True,True,True,True,4,4,Onion,weekly,yes,1620,5.0,4.0,10.0,very disappointed,kg,49,Mandi arrivals info,Good to see where tomato is going
+S026,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,False,False,False,False,False,0,0,Onion,daily,,0,,,,did not use,kg,0,,
+S027,SYNTHETIC,restaurant_dhaba,IIM network,web,True,True,True,True,False,3,4,Onion,weekly,no,0,4.0,4.0,4.0,somewhat disappointed,kg,99,"More vegetables (green chilli, garlic, ginger)",Would like kg prices for my shop area
+S028,SYNTHETIC,restaurant_dhaba,in-person visit,whatsapp,True,True,True,False,True,3,4,Tomato,weekly,no,0,3.0,4.0,5.0,very disappointed,kg,99,Hindi or Punjabi messages,The range makes it believable
+S029,SYNTHETIC,restaurant_dhaba,IIM network,whatsapp,True,True,True,True,False,3,7,Tomato,weekly,no,0,3.0,4.0,4.0,somewhat disappointed,quintal,0,Daily WhatsApp alert,Weekly is enough for me
+S030,SYNTHETIC,restaurant_dhaba,in-person visit,whatsapp,True,True,True,False,True,3,5,Potato,daily,no,0,5.0,4.0,10.0,very disappointed,kg,0,Estimate of money saved,The range makes it believable
+S031,SYNTHETIC,hotel,in-person visit,whatsapp,True,True,False,False,True,2,3,Potato,weekly,no,0,2.0,1.0,4.0,not disappointed,kg,0,Nothing / fine as is,Too many numbers
+S032,SYNTHETIC,hotel,in-person visit,both,True,True,False,True,True,3,7,Onion,weekly,yes,549,3.0,3.0,4.0,very disappointed,kg,99,Daily WhatsApp alert,The range makes it believable
+S033,SYNTHETIC,hotel,in-person visit,whatsapp,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S034,SYNTHETIC,hotel,in-person visit,whatsapp,True,True,True,True,True,4,6,Onion,weekly,yes,732,5.0,5.0,6.0,very disappointed,kg,49,Link to order from an app,Good to see where tomato is going
+S035,SYNTHETIC,hotel,in-person visit,whatsapp,False,False,False,False,False,0,0,Tomato,daily,,0,,,,did not use,kg,0,,
+S036,SYNTHETIC,hotel,referral,both,False,False,False,False,False,0,0,Tomato,weekly,,0,,,,did not use,quintal,0,,
+S037,SYNTHETIC,hotel,in-person visit,whatsapp,True,True,True,False,True,3,8,Tomato,weekly,yes,478,4.0,4.0,8.0,very disappointed,kg,199,Estimate of money saved,The range makes it believable
+S038,SYNTHETIC,hotel,in-person visit,web,True,True,True,False,True,3,7,Potato,weekly,yes,1403,5.0,4.0,7.0,very disappointed,kg,49,Link to order from an app,The range makes it believable
+S039,SYNTHETIC,mess,in-person visit,web,True,True,True,True,True,4,7,Onion,weekly,yes,25,4.0,4.0,7.0,very disappointed,kg,49,Estimate of money saved,The range makes it believable
+S040,SYNTHETIC,mess,referral,whatsapp,True,True,True,False,False,2,10,Onion,daily,yes,1417,4.0,3.0,10.0,very disappointed,kg,0,Estimate of money saved,Helped me buy onion before the jump
+S041,SYNTHETIC,mess,in-person visit,whatsapp,True,True,True,False,False,2,5,Tomato,weekly,no,0,4.0,2.0,7.0,somewhat disappointed,quintal,0,Hindi or Punjabi messages,Weekly is enough for me
+S042,SYNTHETIC,mess,referral,both,True,True,True,True,True,4,3,Potato,weekly,no,0,4.0,3.0,9.0,very disappointed,quintal,499,"More vegetables (green chilli, garlic, ginger)",Good to see where tomato is going
+S043,SYNTHETIC,household,IIM network,whatsapp,True,True,True,False,False,2,2,Tomato,weekly,no,0,2.0,3.0,7.0,somewhat disappointed,kg,0,Nothing / fine as is,Weekly is enough for me
+S044,SYNTHETIC,household,IIM network,both,True,True,False,True,True,3,4,Onion,daily,no,0,4.0,4.0,8.0,very disappointed,kg,0,Estimate of money saved,Helped me buy onion before the jump
+S045,SYNTHETIC,household,IIM network,whatsapp,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S046,SYNTHETIC,household,IIM network,whatsapp,True,True,True,False,False,2,4,Onion,weekly,no,0,3.0,5.0,7.0,very disappointed,kg,0,Mandi arrivals info,I check it every Monday before ordering
+S047,SYNTHETIC,household,IIM network,both,False,False,False,False,False,0,0,Potato,daily,,0,,,,did not use,kg,0,,
+S048,SYNTHETIC,household,referral,both,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S049,SYNTHETIC,household,in-person visit,whatsapp,True,True,True,False,True,3,11,Onion,daily,no,0,4.0,4.0,8.0,very disappointed,kg,19,Hindi or Punjabi messages,The range makes it believable
+S050,SYNTHETIC,household,IIM network,both,True,True,False,False,True,2,2,Onion,daily,no,0,2.0,2.0,1.0,not disappointed,kg,0,Hindi or Punjabi messages,My vendor fixes the price anyway
+S051,SYNTHETIC,household,IIM network,web,True,True,True,False,False,2,3,Tomato,weekly,no,0,3.0,3.0,5.0,somewhat disappointed,kg,0,Mandi arrivals info,Would like kg prices for my shop area
+S052,SYNTHETIC,household,IIM network,web,False,False,False,False,False,0,0,Onion,daily,,0,,,,did not use,kg,0,,
+S053,SYNTHETIC,household,IIM network,whatsapp,True,True,False,True,True,3,4,Onion,weekly,no,0,1.0,2.0,5.0,not disappointed,kg,0,"More vegetables (green chilli, garlic, ginger)",Too many numbers
+S054,SYNTHETIC,household,IIM network,both,True,True,False,False,False,1,3,Tomato,weekly,yes,96,4.0,2.0,4.0,somewhat disappointed,kg,19,Mandi arrivals info,Sometimes the shop price is different
+S055,SYNTHETIC,household,referral,both,True,True,True,False,False,2,1,Onion,daily,yes,153,3.0,3.0,4.0,somewhat disappointed,kg,0,Hindi or Punjabi messages,Weekly is enough for me
+S056,SYNTHETIC,household,IIM network,whatsapp,False,False,False,False,False,0,0,Tomato,weekly,,0,,,,did not use,kg,0,,
+S057,SYNTHETIC,household,IIM network,whatsapp,True,True,False,False,False,1,3,Potato,weekly,no,0,3.0,3.0,3.0,not disappointed,kg,19,Daily WhatsApp alert,Too many numbers
+S058,SYNTHETIC,household,IIM network,web,False,False,False,False,False,0,0,Tomato,daily,,0,,,,did not use,kg,0,,
+S059,SYNTHETIC,household,IIM network,whatsapp,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S060,SYNTHETIC,household,IIM network,whatsapp,True,True,False,False,False,1,1,Potato,weekly,no,0,2.0,2.0,3.0,not disappointed,kg,0,Mandi arrivals info,My vendor fixes the price anyway
+S061,SYNTHETIC,household,IIM network,whatsapp,True,True,True,False,True,3,6,Potato,weekly,yes,201,4.0,4.0,10.0,very disappointed,kg,0,Nothing / fine as is,Helped me buy onion before the jump
+S062,SYNTHETIC,household,IIM network,whatsapp,False,False,False,False,False,0,0,Tomato,daily,,0,,,,did not use,kg,0,,
+S063,SYNTHETIC,household,in-person visit,whatsapp,False,False,False,False,False,0,0,Tomato,weekly,,0,,,,did not use,kg,0,,
+S064,SYNTHETIC,household,referral,whatsapp,True,True,False,True,False,2,3,Potato,weekly,no,0,3.0,3.0,6.0,somewhat disappointed,kg,0,"More vegetables (green chilli, garlic, ginger)",Useful but I still ask my vendor
+S065,SYNTHETIC,household,IIM network,whatsapp,True,True,True,True,True,4,6,Potato,daily,no,0,4.0,3.0,8.0,very disappointed,kg,0,Mandi arrivals info,The range makes it believable
+S066,SYNTHETIC,household,IIM network,whatsapp,True,True,True,True,False,3,3,Tomato,weekly,no,0,4.0,4.0,6.0,very disappointed,kg,0,Nothing / fine as is,Helped me buy onion before the jump
+S067,SYNTHETIC,household,IIM network,web,True,True,True,True,False,3,6,Tomato,daily,yes,93,4.0,1.0,6.0,somewhat disappointed,kg,0,Hindi or Punjabi messages,Weekly is enough for me
+S068,SYNTHETIC,household,IIM network,web,True,True,False,True,True,3,3,Onion,weekly,yes,50,4.0,3.0,6.0,somewhat disappointed,kg,0,Link to order from an app,Useful but I still ask my vendor
+S069,SYNTHETIC,household,IIM network,whatsapp,False,False,False,False,False,0,0,Potato,daily,,0,,,,did not use,kg,0,,
+S070,SYNTHETIC,household,in-person visit,web,False,False,False,False,False,0,0,Tomato,daily,,0,,,,did not use,kg,0,,
+S071,SYNTHETIC,household,referral,whatsapp,True,True,False,False,False,1,2,Onion,weekly,yes,75,3.0,3.0,3.0,not disappointed,kg,49,Daily WhatsApp alert,Too many numbers
+S072,SYNTHETIC,household,IIM network,both,True,True,False,False,True,2,5,Tomato,daily,yes,113,3.0,3.0,7.0,somewhat disappointed,kg,19,Estimate of money saved,Sometimes the shop price is different
+S073,SYNTHETIC,student,IIM network,whatsapp,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S074,SYNTHETIC,student,IIM network,web,False,False,False,False,False,0,0,Tomato,daily,,0,,,,did not use,kg,0,,
+S075,SYNTHETIC,student,IIM network,both,False,False,False,False,False,0,0,Potato,weekly,,0,,,,did not use,kg,0,,
+S076,SYNTHETIC,student,referral,both,True,True,True,True,False,3,1,Potato,weekly,yes,88,5.0,3.0,8.0,very disappointed,kg,0,Mandi arrivals info,The range makes it believable
+S077,SYNTHETIC,student,referral,web,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S078,SYNTHETIC,student,IIM network,both,True,True,False,False,True,2,3,Tomato,weekly,no,0,2.0,3.0,5.0,somewhat disappointed,kg,0,Estimate of money saved,Useful but I still ask my vendor
+S079,SYNTHETIC,student,IIM network,whatsapp,True,True,False,False,False,1,1,Onion,weekly,yes,140,3.0,3.0,2.0,not disappointed,kg,0,Daily WhatsApp alert,Not relevant for small quantities
+S080,SYNTHETIC,student,IIM network,whatsapp,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S081,SYNTHETIC,student,IIM network,web,True,True,True,False,True,3,4,Potato,weekly,no,0,3.0,3.0,4.0,somewhat disappointed,kg,0,Estimate of money saved,Weekly is enough for me
+S082,SYNTHETIC,student,IIM network,both,False,False,False,False,False,0,0,Onion,daily,,0,,,,did not use,kg,0,,
+S083,SYNTHETIC,student,referral,web,True,True,True,False,True,3,2,Onion,weekly,no,0,2.0,3.0,2.0,somewhat disappointed,kg,0,Mandi arrivals info,Sometimes the shop price is different
+S084,SYNTHETIC,student,referral,whatsapp,True,True,False,True,False,2,0,Onion,weekly,no,0,2.0,3.0,1.0,not disappointed,kg,49,"More vegetables (green chilli, garlic, ginger)",Too many numbers
+S085,SYNTHETIC,student,IIM network,whatsapp,True,True,False,False,False,1,2,Tomato,daily,no,0,2.0,1.0,3.0,not disappointed,kg,0,Daily WhatsApp alert,My vendor fixes the price anyway
+S086,SYNTHETIC,student,IIM network,both,True,True,False,False,False,1,1,Tomato,weekly,no,0,1.0,2.0,3.0,not disappointed,kg,0,Link to order from an app,Not relevant for small quantities
+S087,SYNTHETIC,student,IIM network,web,True,True,True,False,False,2,6,Tomato,weekly,no,0,3.0,3.0,5.0,somewhat disappointed,kg,0,Nothing / fine as is,Would like kg prices for my shop area
+S088,SYNTHETIC,student,IIM network,whatsapp,True,True,True,True,False,3,5,Potato,weekly,yes,167,3.0,1.0,5.0,not disappointed,kg,0,Estimate of money saved,Forgot to open it
+S089,SYNTHETIC,student,referral,web,True,True,True,False,False,2,3,Tomato,daily,no,0,3.0,2.0,6.0,somewhat disappointed,kg,0,Link to order from an app,Would like kg prices for my shop area
+S090,SYNTHETIC,student,referral,web,False,False,False,False,False,0,0,Tomato,weekly,,0,,,,did not use,kg,0,,
+S091,SYNTHETIC,trader_vendor,in-person visit,whatsapp,True,True,True,True,False,3,3,Onion,weekly,yes,714,5.0,5.0,10.0,very disappointed,kg,0,"More vegetables (green chilli, garlic, ginger)",Helped me buy onion before the jump
+S092,SYNTHETIC,trader_vendor,in-person visit,both,True,True,True,True,False,3,3,Tomato,weekly,yes,990,3.0,3.0,6.0,somewhat disappointed,quintal,49,Estimate of money saved,Would like kg prices for my shop area
+S093,SYNTHETIC,trader_vendor,in-person visit,both,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,quintal,0,,
+S094,SYNTHETIC,trader_vendor,IIM network,both,True,True,False,True,True,3,6,Potato,weekly,yes,179,4.0,3.0,6.0,somewhat disappointed,kg,0,Hindi or Punjabi messages,Useful but I still ask my vendor
+S095,SYNTHETIC,trader_vendor,in-person visit,web,False,False,False,False,False,0,0,Potato,daily,,0,,,,did not use,kg,0,,
+S096,SYNTHETIC,trader_vendor,in-person visit,both,False,False,False,False,False,0,0,Tomato,daily,,0,,,,did not use,kg,0,,
+S097,SYNTHETIC,trader_vendor,in-person visit,both,False,False,False,False,False,0,0,Onion,weekly,,0,,,,did not use,kg,0,,
+S098,SYNTHETIC,trader_vendor,IIM network,both,True,True,False,False,False,1,7,Tomato,weekly,yes,530,3.0,2.0,4.0,somewhat disappointed,kg,199,Estimate of money saved,Useful but I still ask my vendor
+S099,SYNTHETIC,trader_vendor,IIM network,both,True,True,True,True,True,4,2,Onion,daily,yes,1124,2.0,4.0,6.0,somewhat disappointed,kg,199,"More vegetables (green chilli, garlic, ginger)",Useful but I still ask my vendor
+S100,SYNTHETIC,trader_vendor,in-person visit,whatsapp,True,True,False,False,False,1,3,Tomato,weekly,yes,839,3.0,3.0,7.0,somewhat disappointed,kg,99,"More vegetables (green chilli, garlic, ginger)",Useful but I still ask my vendor

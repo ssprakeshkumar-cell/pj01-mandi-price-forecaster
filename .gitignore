@@ -1,0 +1,20 @@
+# Secrets: never commit
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large or regenerated files
+outputs/pipeline_log.txt
+outputs/backtest_predictions.csv
+data/raw/full_downloads/
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db

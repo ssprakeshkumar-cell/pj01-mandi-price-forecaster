@@ -1,0 +1,39 @@
+{
+  "_comment": "PJ01 design tokens v1. Earthy mandi palette; orange is reserved for forecasts, blue for actual prices. Before release, check text/background pairs with a WCAG AA contrast checker (4.5:1 for body text).",
+  "color": {
+    "brand_green": "#2f6f3e",
+    "brand_green_tint": "#eef4ef",
+    "ink": "#1f2a1f",
+    "ink_muted": "#5c5c5c",
+    "ink_faint": "#9a9a9a",
+    "surface": "#ffffff",
+    "surface_alt": "#f7f7f7",
+    "page": "#f4f1ea",
+    "actual_price_line": "#4c78a8",
+    "forecast_line": "#f58518",
+    "forecast_band_opacity": 0.25,
+    "rise": "#b23b3b",
+    "fall": "#2f6f3e",
+    "info_bg": "#e8f1fb",
+    "info_ink": "#1d4f80",
+    "warning_bg": "#fff3cd",
+    "warning_border": "#e0b100",
+    "warning_ink": "#6b5200"
+  },
+  "type": {
+    "font_family": "Inter, 'Segoe UI', Arial, sans-serif",
+    "title": { "size_px": 22, "weight": 700 },
+    "metric_value": { "size_px": 20, "weight": 700 },
+    "body": { "size_px": 14, "weight": 400 },
+    "caption": { "size_px": 11, "weight": 400 }
+  },
+  "space": { "xs": 4, "s": 8, "m": 12, "l": 16, "xl": 24 },
+  "radius": { "control": 8, "card": 8, "phone_frame": 28 },
+  "layout": { "min_width_px": 360, "tap_target_min_px": 44 },
+  "content_rules": [
+    "Prices always in Rs/kg in the interface; Rs/quintal only in data files",
+    "Every forecast shows a range",
+    "Signals use 'likely', never 'will'",
+    "Synthetic data always carries a visible label"
+  ]
+}

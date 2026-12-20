@@ -1,0 +1,27 @@
+id,area,story,test,steps,expected,type,status_2026_12_20
+TC01,Data,—,Dates in four formats parse identically,"pytest tests/test_data_clean.py::test_parse_dates_does_not_swap_day_and_month",All parse to 2024-01-05,Automated,Pass
+TC02,Data,—,API column names are mapped,"pytest ...::test_standardise_columns_handles_api_names",modal_price and market found,Automated,Pass
+TC03,Data,—,Invalid rows are dropped with reasons,"pytest ...::test_clean_drops_bad_rows_and_keeps_good_ones",1 row kept; 6 drop reasons recorded,Automated,Pass
+TC04,Data,—,Outlier filter uses only past days,"pytest ...::test_outlier_uses_only_past_days",10x typo dropped,Automated,Pass
+TC05,Data,—,Filled weeks flagged as not observed,"pytest ...::test_weekly_series_flags_filled_weeks","observed = T,F,F,T; carry-forward then interpolate",Automated,Pass
+TC06,Data,—,Thin final week dropped,"pytest ...::test_thin_final_week_is_dropped",Week with 1 trading day removed,Automated,Pass
+TC07,Data,—,Varieties combined by arrival weights,"pytest ...::test_daily_observations_weights_by_arrivals",1250 = (1000x30 + 2000x10) / 40,Automated,Pass
+TC08,Models,US01,Each of 5 methods returns positive finite forecasts,"pytest tests/test_models.py (parametrised)",5 passes,Automated,Pass
+TC09,Models,US05,No method sees future data,"pytest ...::test_no_model_can_see_the_future",Identical forecasts with tampered future,Automated,Pass
+TC10,Backtest,US05,Origins leave room for all horizons,"pytest ...::test_backtest_origins_leave_room_for_every_horizon",Last origin + 4 < length,Automated,Pass
+TC11,Backtest,US05,Scores and ranges computed for every horizon,"pytest ...::test_backtest_scores_and_ranges",Ranges ordered; all horizons present,Automated,Pass
+TC12,Backtest,US05,Unobserved targets never scored,"pytest ...::test_backtest_skips_unobserved_targets",Empty predictions,Automated,Pass
+TC13,Pipeline,US01 US03 US04,End-to-end on sample,"pytest tests/test_pipeline.py::test_pipeline_runs_on_sample","3 vegetables x 2 views; low <= point <= high; retail > 0",Automated,Pass
+TC14,WhatsApp,US07,Estimated retail labelled,"pytest ...::test_whatsapp_marks_estimated_retail","'(estimate)' and 'rising' present",Automated,Pass
+TC15,Analytics,US09,No events without token,"pytest ...::test_analytics_is_silent_without_token",Returns False; nothing sent,Automated,Pass
+TC16,App,US06,DEMO banner on synthetic data,Run pipeline --sample; open app,Yellow DEMO MODE warning visible,AppTest + manual,Pass (AppTest)
+TC17,App,US01 US02,Business weekly view per vegetable,Select each vegetable + Restaurant / trader + Next 4 weeks,"3 metrics, signal sentence, chart, table; no errors",AppTest,Pass
+TC18,App,US03,Daily view marks closed days,Select Next 7 days,Sunday shows 'usually closed'; not plotted,Manual,To do
+TC19,App,US04,Household view shows retail Rs/kg,Select Household / student,Values match retail_rs_kg in forecasts.csv,Manual,To do
+TC20,App,—,Phone layout 360 px,Open on a low-end Android,No horizontal scrolling; tap targets usable,Manual,To do
+TC21,App,—,Empty state,Delete outputs/forecasts.csv; open app,'No forecasts yet' message; no crash,Manual,To do
+TC22,Release,US08,Weekly workflow commits outputs,Actions → Weekly forecast → Run workflow,New commit; app 'last updated' changes,Manual,To do (needs API key)
+TC23,Real data,—,Coverage acceptable,Run pipeline on real data; read run_meta.json,observed_share >= 0.6 weekly for each vegetable,Manual,To do
+TC24,Accuracy,—,PRD accuracy target,Run 02_model_comparison on real data,Weekly skill vs seasonal naive >= 10% per vegetable,Analysis,To do
+TC25,Accuracy,—,Range honesty,Section 3 of 02_model_comparison on real data,Coverage 70-90% for the chosen method,Analysis,To do
+TC26,Privacy,—,No secrets committed,git log -p | findstr /i "api-key token",No real keys found,Manual,To do

@@ -1,0 +1,70 @@
+# PJ01 Mandi Price Forecaster - project settings
+# Change values here, not in the code. Every script reads this file.
+
+[project]
+code = "PJ01"
+name = "Mandi Price Forecaster"
+app_url = ""             # paste the Streamlit Cloud link after deployment (Phase 7)
+feedback_form_url = ""   # paste the Google Form link before the beta (Phase 8)
+
+[market]
+commodities = ["Onion", "Potato", "Tomato"]
+state = "Punjab"
+district = "Amritsar"
+# Agmarknet market names exactly as they appear in the downloaded files.
+# Check the names in your first download and edit this list if they differ.
+markets = ["Amritsar(Amritsar Mewa Mandi)"]
+
+# Optional lead indicator per commodity: a large producing-region mandi whose price may move first.
+# Punjab buys most onion from Maharashtra, so Lasalgaon may lead Amritsar onion prices.
+# Leave a commodity out (or set "") to switch the feature off. Phase 5 tests whether it helps.
+[market.reference_markets]
+Onion = "Lasalgaon"
+
+[retail]
+# Household prices (Rs per kg) from the Department of Consumer Affairs Price Monitoring System.
+# Download into data/raw/retail/. Verify in Phase 0 that the centre below reports these vegetables.
+centre = "Amritsar"
+# Used only when no retail data exists: retail Rs/kg = mandi Rs/quintal / 100 x markup.
+# Replace with the markup measured from your own shop price checks (task 0.10).
+fallback_markup = 1.4
+
+[data]
+raw_dir = "data/raw"
+retail_dir = "data/raw/retail"
+sample_file = "data/sample/SYNTHETIC_agmarknet_amritsar.csv"
+sample_retail_file = "data/sample/SYNTHETIC_doca_retail_amritsar.csv"
+processed_dir = "data/processed"
+outlier_ratio = 3.0          # drop a daily price above 3x or below 1/3 of its 15-day rolling median
+
+# Two forecast views. Each runs its own backtest and keeps its own accuracy numbers.
+[model.daily]
+horizons = [1, 2, 3, 4, 5, 6, 7]   # next 7 days
+season_length = 364                # same weekday, one year earlier
+lags = [1, 2, 3, 7, 14, 28, 364]
+roll_windows = [7, 28]
+max_ffill = 3                      # carry a price over at most 3 non-reporting days (Sundays, holidays)
+backtest_len = 364                 # test on the last year
+backtest_step = 5                  # re-forecast every 5 days, so test start days rotate through the week
+min_train = 730                    # never train on less than 2 years
+
+[model.weekly]
+horizons = [1, 2, 3, 4]            # next 1-4 weeks
+season_length = 52
+lags = [1, 2, 3, 4, 8, 13, 26, 52]
+roll_windows = [4, 13]
+max_ffill = 2
+backtest_len = 104                 # test on the last 2 years
+backtest_step = 4
+min_train = 104
+
+[model.common]
+interval = 0.80                    # width of the likely price range (80%)
+
+[api]
+# data.gov.in Open Government Data API (free key after sign-up at data.gov.in).
+# resource_id: open the dataset "Variety-wise Daily Market Prices Data of Commodity",
+# click "API" and copy the resource id. Keep the key in .env, never here.
+base_url = "https://api.data.gov.in/resource"
+resource_id = ""
+page_size = 1000

@@ -1,0 +1,81 @@
+{
+  "run_at": "2026-12-20T17:22:54",
+  "data_mode": "SYNTHETIC",
+  "cleaning": {
+    "rows_in": 18983,
+    "rows_out": 14301,
+    "dropped": {
+      "other market": 4637,
+      "outlier vs past 15 days": 45
+    }
+  },
+  "commodities": {
+    "Onion": {
+      "first_date": "2019-01-01",
+      "last_date": "2026-12-15",
+      "reporting_days": 2382,
+      "reference_market": "Lasalgaon",
+      "retail_ratio": 1.406,
+      "retail_basis": "measured",
+      "views": {
+        "daily": {
+          "model": "gbm",
+          "points": 2906,
+          "observed_share": 0.82,
+          "avg_mape_pct": 2.84
+        },
+        "weekly": {
+          "model": "gbm",
+          "points": 415,
+          "observed_share": 1.0,
+          "avg_mape_pct": 2.35
+        }
+      }
+    },
+    "Potato": {
+      "first_date": "2019-01-01",
+      "last_date": "2026-12-15",
+      "reporting_days": 2386,
+      "reference_market": "",
+      "retail_ratio": 1.386,
+      "retail_basis": "measured",
+      "views": {
+        "daily": {
+          "model": "gbm",
+          "points": 2906,
+          "observed_share": 0.821,
+          "avg_mape_pct": 3.09
+        },
+        "weekly": {
+          "model": "ets",
+          "points": 415,
+          "observed_share": 1.0,
+          "avg_mape_pct": 3.21
+        }
+      }
+    },
+    "Tomato": {
+      "first_date": "2019-01-01",
+      "last_date": "2026-12-15",
+      "reporting_days": 2385,
+      "reference_market": "",
+      "retail_ratio": 1.578,
+      "retail_basis": "measured",
+      "views": {
+        "daily": {
+          "model": "gbm",
+          "points": 2906,
+          "observed_share": 0.821,
+          "avg_mape_pct": 4.43
+        },
+        "weekly": {
+          "model": "ets",
+          "points": 415,
+          "observed_share": 1.0,
+          "avg_mape_pct": 5.19
+        }
+      }
+    }
+  },
+  "runtime_sec": 221.9
+}

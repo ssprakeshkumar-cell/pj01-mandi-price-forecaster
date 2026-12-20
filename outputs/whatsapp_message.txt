@@ -1,0 +1,21 @@
+*Amritsar vegetable price outlook* (20 Dec 2026)
+
+TEST MESSAGE: built from SAMPLE data, not real prices.
+
+*Onion*: prices likely falling over the next 4 weeks
+  Mandi, week to 20 Dec: Rs 32-34/kg
+  Shop price, same week: about Rs 45-48/kg
+  Mandi, week to 10 Jan: Rs 30-33/kg
+
+*Potato*: prices likely falling over the next 4 weeks
+  Mandi, week to 20 Dec: Rs 19-20/kg
+  Shop price, same week: about Rs 26-28/kg
+  Mandi, week to 10 Jan: Rs 17-20/kg
+
+*Tomato*: prices likely falling over the next 4 weeks
+  Mandi, week to 20 Dec: Rs 12-14/kg
+  Shop price, same week: about Rs 20-22/kg
+  Mandi, week to 10 Jan: Rs 11-13/kg
+
+Ranges show where the price is likely to fall 8 times out of 10. Forecasts can be wrong.
+Reply STOP to leave this list.
