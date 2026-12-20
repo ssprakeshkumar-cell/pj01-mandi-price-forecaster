@@ -19,7 +19,8 @@ plus a weekly WhatsApp message (sent by hand from a WhatsApp Business broadcast 
 ## Code map
 - `config/settings.toml`: every tunable value (commodities, markets, horizons, backtest sizes). Change settings here, not in code.
 - `src/mandi_forecaster/`: data_fetch → data_clean → features → models → backtest → forecast → pipeline; whatsapp, analytics
-- `app/streamlit_app.py`: reads `outputs/` only; never runs models
+- `app/streamlit_app.py`: reads `outputs/` and the design tokens only; never runs models
+- `.streamlit/config.toml`: app theme; must match `docs/02_design/02_design_tokens_v1.json` (the source of truth)
 - `docs/00_…09_…`: one folder per SDLC phase (see MASTER DEV SOP)
 
 ## Rules

@@ -1,0 +1,32 @@
+# App theme. Every value comes from docs/02_design/02_design_tokens_v1.json (the source of truth).
+# Change the tokens first, then this file; tests/test_app.py fails if the two disagree.
+
+[theme]
+base = "light"                            # same look even when the phone is in dark mode
+primaryColor = "#2f6f3e"                  # brand_green
+backgroundColor = "#ffffff"               # surface
+secondaryBackgroundColor = "#f7f7f7"      # surface_alt
+textColor = "#1f2a1f"                     # ink
+linkColor = "#2f6f3e"                     # brand_green
+font = "Inter, 'Segoe UI', Arial, sans-serif"
+baseFontSize = 14                         # body
+headingFontSizes = ["22px"]               # title
+headingFontWeights = [700]
+metricValueFontSize = "20px"              # metric_value
+metricValueFontWeight = 700
+baseRadius = "8px"                        # radius.control / radius.card
+dataframeHeaderBackgroundColor = "#eef4ef"  # brand_green_tint
+chartCategoricalColors = ["#4c78a8", "#f58518"]  # actual_price_line, forecast_line
+
+# Price signals: red = rise, green = fall
+redColor = "#b23b3b"                      # rise
+redTextColor = "#b23b3b"
+greenColor = "#2f6f3e"                    # fall
+greenTextColor = "#2f6f3e"
+greenBackgroundColor = "#eef4ef"          # brand_green_tint
+
+# Message boxes
+blueBackgroundColor = "#e8f1fb"           # info_bg
+blueTextColor = "#1d4f80"                 # info_ink
+yellowBackgroundColor = "#fff3cd"         # warning_bg
+yellowTextColor = "#6b5200"               # warning_ink
