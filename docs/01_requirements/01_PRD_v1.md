@@ -3,7 +3,7 @@
 Owner: Rakesh Kumar (playing Product Manager and Business Analyst) · Status: draft, frozen after Phase 0 interviews
 
 ## 1. Summary
-A free web app and weekly WhatsApp alert that forecast **onion, potato and tomato** prices in **Amritsar** for the **next 7 days** and **next 1–4 weeks**, with an 80% likely range and a visible accuracy record. Restaurants, dhabas and hotels see mandi prices; households and students see shop prices.
+A free web app and weekly WhatsApp alert that forecast **onion, potato and tomato** prices in **Amritsar** for the **next 7 days** and **next 1–4 weeks**, with an 80% likely range and a visible accuracy record. Businesses (mainly dhabas, restaurants, the campus mess and vendors) see mandi prices; households and students see shop prices.
 
 ## 2. Goals and non-goals
 **Goals (v1)**
@@ -21,13 +21,20 @@ A free web app and weekly WhatsApp alert that forecast **onion, potato and tomat
 - No automated WhatsApp API sending (paid); the message is generated and sent by hand.
 
 ## 3. Users and needs
+- **Primary users:** dhabas, restaurants, the campus mess and vendors.
+- **Lower priority in v1:** hotels and app-first households (those who mostly order vegetables through quick-commerce apps). They can still use the app, but they don't drive the v1 scope.
+
+> This priority order comes from **SYNTHETIC practice interviews** (`docs/00_discovery/00_SYNTHETIC_interview_synthesis_v1.md`, decision #14), not real users. Confirm it with real interviews before treating it as final.
+
 | Persona | Need | What PJ01 shows |
 | --- | --- | --- |
-| **Gurpreet, dhaba owner** (primary) | "Should I buy 2 weeks of onion today or wait?" | Weekly mandi forecast in Rs/kg, range, rise / fall signal |
-| **Hotel / mess purchase manager** | Plan the weekly purchase budget | 4-week outlook for all three vegetables |
+| **Gurpreet, dhaba / restaurant owner** (primary) | "Should I buy 2 weeks of onion today or wait?" | Weekly mandi forecast in Rs/kg, range, rise / fall signal |
+| **Campus mess purchase manager** (primary) | Plan the weekly purchase budget | 4-week outlook for all three vegetables |
+| **Vendor / trader** (primary) | Next few days | 7-day mandi forecast |
 | **Household (Neha, family of 5)** | "Is this a good week to buy a 10 kg bag?" | Shop price forecast in Rs/kg |
 | **Student** | Mostly curiosity / mess feedback | Same as household |
-| **Vendor / trader** | Next few days | 7-day mandi forecast |
+| **Hotel purchase manager** (lower priority) | Plan the weekly purchase budget | Same as campus mess |
+| **App-first household** (lower priority) | Orders when needed; rarely plans around price | Same as household |
 
 ## 4. Scope: features (MoSCoW)
 | ID | Feature | Priority |
@@ -37,7 +44,7 @@ A free web app and weekly WhatsApp alert that forecast **onion, potato and tomat
 | F3 | Mandi price view (Rs/kg) and shop price view (Rs/kg) | Must |
 | F4 | Rise / fall / steady signal in plain words | Must |
 | F5 | Accuracy panel (backtest error and direction hit rate per method) | Must |
-| F6 | Weekly WhatsApp message text generated automatically | Must |
+| F6 | Weekly WhatsApp message text generated automatically, in the order onion, potato, tomato; tomato framed for menu planning (decision #15) | Must |
 | F7 | Clear banner whenever data is synthetic | Must |
 | F8 | Weekly automatic refresh (GitHub Actions) | Should |
 | F9 | Anonymous usage tracking (Mixpanel) and feedback form link | Should |

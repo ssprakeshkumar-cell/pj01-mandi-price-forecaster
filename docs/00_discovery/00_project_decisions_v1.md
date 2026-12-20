@@ -4,9 +4,11 @@ Every scope decision for PJ01, who made it, and why. Add new rows at the bottom;
 
 Decisions 1–12 were made by Rakesh on 20 Dec 2026 at project kickoff.
 
+Decisions 14–17 come from **SYNTHETIC practice interviews** (`00_SYNTHETIC_interview_synthesis_v1.md`), not real users. Treat them as provisional and review them after the real interviews.
+
 | # | Decision | Choice | Reason / implication |
 | --- | --- | --- | --- |
-| 1 | Main user | Restaurants, dhabas and hotels (bulk buyers) | Buy onion, potato and tomato every few days in kg-to-quintal lots, so timing a purchase saves real money |
+| 1 | Main user (Replaced by #14, provisional) | Restaurants, dhabas and hotels (bulk buyers) | Buy onion, potato and tomato every few days in kg-to-quintal lots, so timing a purchase saves real money |
 | 2 | Secondary users | Households and families, students (hostels, mess), wholesale traders / arhtiyas, small retailers / sabzi vendors | Households and students need retail prices, not mandi prices (see #8) |
 | 3 | Objectives (all four) | Learn the full build cycle; test a startup idea; real product with real users; placement portfolio | Every phase produces a document worth showing in an interview |
 | 4 | Quick-commerce link (Zepto, Blinkit) | Not in v1; revisit after the beta | As far as we know, neither offers a public ordering API, and their app prices are retail prices set by them, not mandi prices |
@@ -19,6 +21,10 @@ Decisions 1–12 were made by Rakesh on 20 Dec 2026 at project kickoff.
 | 11 | Budget | Rs 0: free tiers only | Streamlit Community Cloud, GitHub, data.gov.in / Agmarknet / CEDA data, Google Forms, Mixpanel free plan, WhatsApp Business app (free) |
 | 12 | Time available | 1–2 hours per week | The code base is pre-built, so Rakesh's hours go to interviews, data downloads, review, deployment and the beta. Realistic pace: about 12–16 calendar weeks to a live beta |
 | 13 | Beta date and 100-user responses | No fixed date. A synthetic sheet of 100 hypothetical user responses is generated for practice | `docs/08_beta/08_SYNTHETIC_beta_responses_v1.csv` is simulated data for building the analysis and dashboards only. It must never be presented as real users in the case study, resume or interviews. Real beta numbers replace it when the beta runs |
+| 14 | Primary users narrowed (A1) | Dhabas, restaurants, the campus mess and vendors; hotels and app-first households are lower priority | From SYNTHETIC practice interviews: pain averaged 4.0 for dhabas, restaurants and the mess and 3.0 for the vendor, against 2.0 for the hotel. Updates PRD §3 |
+| 15 | Alert order and tomato wording (A2) | Onion, potato, tomato; tomato carries the line "Tomato spoils fast: use this for menu planning." | From SYNTHETIC practice interviews: onion and potato can be stored, so a forecast can change when people buy; tomato is mostly handled through menu changes |
+| 16 | Fair price range for negotiation (A3) | Add user story US13 | From SYNTHETIC practice interviews: one restaurant (S-I04) would use the forecast to negotiate with its vendor |
+| 17 | Vendor rate line (A4) | Show "Your vendor's rate is likely to move the same way." in the WhatsApp message and beside mandi prices in the app | From SYNTHETIC practice interviews: many businesses pay a delivered price, not the mandi price. That the two move together is an assumption to check with real vendor rates |
 
 ## Open questions (answer as the project reaches each phase)
 
