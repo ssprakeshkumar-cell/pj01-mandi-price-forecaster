@@ -2,6 +2,12 @@
 
 All notable changes to PJ01. Format: newest first; versions follow semantic versioning (MAJOR.MINOR.PATCH).
 
+## [Unreleased]
+### Changed
+- WhatsApp message lists onion, potato, then tomato, with a menu-planning note for tomato.
+- WhatsApp message and the app's business view say the vendor's rate is likely to move the same way.
+- Requirements: primary users narrowed, user story US13 and decisions #14–#17 added. All come from SYNTHETIC practice interviews.
+
 ## [0.1.0] - 2026-12-20
 ### Added
 - Project documents for phases 0–9 (`docs/`).

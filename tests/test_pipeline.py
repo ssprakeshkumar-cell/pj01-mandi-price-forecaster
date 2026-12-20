@@ -33,6 +33,20 @@ def test_whatsapp_marks_estimated_retail():
     assert "(estimate)" in text and "rising" in text
 
 
+def test_whatsapp_order_and_notes():
+    row = {
+        "view": "weekly", "target_date": "2027-01-03", "horizon": 1,
+        "mandi_rs_qtl": 2000, "mandi_low_rs_qtl": 1800, "mandi_high_rs_qtl": 2200,
+        "retail_rs_kg": 28.0, "retail_low_rs_kg": 25.2, "retail_high_rs_kg": 30.8, "retail_basis": "measured",
+    }
+    fc = pd.DataFrame([{"commodity": c, **row} for c in ("Tomato", "Potato", "Onion")])
+    text = whatsapp.compose(fc, {})
+    tomato_note = "Tomato spoils fast: use this for menu planning."
+    assert text.index("*Onion*") < text.index("*Potato*") < text.index("*Tomato*") < text.index(tomato_note)
+    assert text.count(tomato_note) == 1
+    assert text.count("Your vendor's rate is likely to move the same way.") == 1
+
+
 def test_analytics_is_silent_without_token(monkeypatch):
     monkeypatch.delenv("MIXPANEL_TOKEN", raising=False)
     assert analytics.track("app_opened", "abc") is False

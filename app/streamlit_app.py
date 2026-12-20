@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from mandi_forecaster import analytics  # noqa: E402
 from mandi_forecaster.config import OUTPUT_DIR, load_settings  # noqa: E402
+from mandi_forecaster.whatsapp import VENDOR_NOTE  # noqa: E402
 
 st.set_page_config(page_title="Amritsar Vegetable Price Forecast", page_icon="🧅", layout="centered")
 settings = load_settings()
@@ -117,6 +118,8 @@ if household:
         st.caption("Shop prices = mandi price × a typical shop markup. This is an estimate, not a measured shop price.")
     else:
         st.caption("Shop prices = mandi price × the shop markup measured from government retail data over the last 8 weeks.")
+else:
+    st.caption(VENDOR_NOTE)  # businesses often pay a delivered price, not the mandi price
 
 # Chart: recent history plus the forecast with its likely range.
 window = 90 if view == "daily" else 52
