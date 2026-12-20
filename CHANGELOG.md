@@ -3,7 +3,12 @@
 All notable changes to PJ01. Format: newest first; versions follow semantic versioning (MAJOR.MINOR.PATCH).
 
 ## [Unreleased]
+### Added
+- App theme from the design tokens (`.streamlit/config.toml`).
+- "Fair price this week" range in the app's restaurant view (US13).
+
 ### Changed
+- App layout for 360 px phones: headline numbers side by side, 44 px tap targets, likely ranges always visible; price rises are red and falls are green.
 - WhatsApp message lists onion, potato, then tomato, with a menu-planning note for tomato.
 - WhatsApp message and the app's business view say the vendor's rate is likely to move the same way.
 - Requirements: primary users narrowed, user story US13 and decisions #14–#17 added. All come from SYNTHETIC practice interviews.
