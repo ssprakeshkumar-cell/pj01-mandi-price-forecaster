@@ -12,7 +12,7 @@ import pandas as pd
 
 
 def _calendar(dates: pd.DatetimeIndex, view: str) -> pd.DataFrame:
-    doy = dates.dayofyear.to_numpy()
+    doy = dates.day_of_year.to_numpy()
     cal = pd.DataFrame(
         {
             "doy_sin": np.sin(2 * np.pi * doy / 365.25),
@@ -21,7 +21,7 @@ def _calendar(dates: pd.DatetimeIndex, view: str) -> pd.DataFrame:
         index=dates,
     )
     if view == "daily":
-        cal["dow"] = dates.dayofweek
+        cal["dow"] = dates.day_of_week
     return cal
 
 
