@@ -1,18 +1,18 @@
 # PJ01 tracker: Mandi Price Forecaster
 
-Project-level tracker (kept here, not in the MASTER DEV SOP). Overall progress = Σ weight × phase completion. Completion: 0% not started · 50% in progress · 100% gate passed.
+Project-level tracker (kept here, not in the MASTER DEV SOP). Overall progress = Σ weight × phase completion. Completion: 0% not started · 50% in progress · 100% gate passed. "Done (practice, synthetic)" means the phase was rehearsed with SYNTHETIC interviews; its real exit gate is still open, so it stays at 50%.
 
 **Start:** 20 Dec 2026 · **Pace:** 1–2 h/week · **Work drafted: 42.5%** · **Gates passed: 10%** (Phase 3 only)
 
 | # | Phase | Weight | Completion | Status | Built so far | What you still need to do (exit gate) |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0 | Discovery | 5 | 50% | In progress | Decisions log, problem statement, desk research, interview guide, interview log template, competitors, lean canvas | Run 10+ interviews; tasks 0.8–0.10; write the go / pivot decision |
-| 1 | Requirements | 10 | 50% | In progress | PRD, 12 user stories, risk register | Freeze the PRD after interviews (accuracy tolerance, units) |
+| 0 | Discovery | 5 | 50% | Done (practice, synthetic) | Decisions log, problem statement, desk research, interview guide, interview log template, competitors, lean canvas, 10 SYNTHETIC practice interviews and synthesis | Run 10+ real interviews; tasks 0.8–0.10; write the go / pivot decision |
+| 1 | Requirements | 10 | 50% | Done (practice, synthetic) | PRD, 13 user stories, risk register; practice adjustments A1–A4 applied | Freeze the PRD after real interviews (accuracy tolerance, units) |
 | 2 | Design | 10 | 50% | In progress | User flows, wireframe, design tokens, usability test plan | Usability test with 5 people; fix the top 3 issues |
 | 3 | Architecture | 10 | 100% | Done | Architecture, 7 ADRs, schema, data dictionary | — (revisit only if ADR-002 conditions change) |
 | 4 | Setup | 5 | 50% | In progress | Repo files, CLAUDE.md, environment.yml, CI, setup guide | Setup guide parts A–C on your laptop; first push to GitHub |
 | 5 | Development | 25 | 50% | In progress | Full pipeline, 5 methods, backtest, app, WhatsApp, analytics, notebooks, model card | Real data (sprints S1–S4); fill the model card's real results |
-| 6 | Testing | 10 | 50% | In progress | 25 automated tests, 26 test cases, test report | TC18–TC26; UAT |
+| 6 | Testing | 10 | 50% | In progress | 26 automated tests, 26 test cases, test report | TC18–TC26; UAT |
 | 7 | Release | 10 | 0% | Not started | Deploy guide, release checklist, privacy notice, weekly workflow | Deploy; workflow test; WhatsApp Business setup |
 | 8 | Beta | 10 | 0% | Not started | Beta plan, tracking plan, surveys, messages, synthetic practice data + report | Run the real 4-week beta |
 | 9 | Decide | 5 | 0% | Not started | Decision memo and case study templates, runbook, retrospective | Write the decision memo and case study with real numbers |
