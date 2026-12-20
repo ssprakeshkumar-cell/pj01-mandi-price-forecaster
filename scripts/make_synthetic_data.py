@@ -34,7 +34,7 @@ MARKUP = {"Onion": 1.45, "Potato": 1.40, "Tomato": 1.60}
 
 
 def log_path(days: pd.DatetimeIndex, base: float, amp: float, peak: int, vol: float) -> np.ndarray:
-    doy = days.dayofyear.to_numpy()
+    doy = days.day_of_year.to_numpy()
     season = amp * np.cos(2 * np.pi * (doy - peak) / 365.25)
     shocks = np.zeros(len(days))
     for i in range(1, len(days)):  # mean-reverting random walk
@@ -62,7 +62,7 @@ def main() -> None:
         for market, path in series.items():
             district, state = ("Nashik", "Maharashtra") if market == "Lasalgaon" else ("Amritsar", "Punjab")
             for i, day in enumerate(days):
-                if day.dayofweek == 6 or i in holidays:  # closed Sundays and holidays
+                if day.day_of_week == 6 or i in holidays:  # closed Sundays and holidays
                     continue
                 if market == "Rayya" and RNG.random() < 0.5:  # smaller mandi reports less often
                     continue

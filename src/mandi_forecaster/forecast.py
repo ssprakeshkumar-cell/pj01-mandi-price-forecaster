@@ -48,14 +48,14 @@ def forecast_view(
     origin = series.index[-1]
     step = pd.Timedelta(days=1 if view == "daily" else 7)
     # Share of past days with a reported price, by weekday (mandis close on Sundays and holidays).
-    open_share = series["observed"].groupby(series.index.dayofweek).mean()
+    open_share = series["observed"].groupby(series.index.day_of_week).mean()
     rows = []
     for h in spec["horizons"]:
         lo_err, hi_err = bands.get(h, (0.0, 0.0))
         mid = point[h]
         lo, hi = mid * float(np.exp(lo_err)), mid * float(np.exp(hi_err))
         target = origin + step * h
-        usually_open = True if view == "weekly" else bool(open_share.get(target.dayofweek, 1.0) >= 0.3)
+        usually_open = True if view == "weekly" else bool(open_share.get(target.day_of_week, 1.0) >= 0.3)
         rows.append(
             {
                 "commodity": commodity,

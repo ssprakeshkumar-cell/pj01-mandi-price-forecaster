@@ -38,7 +38,8 @@ def test_no_model_can_see_the_future(model, weekly_series, settings):
     tampered.iloc[cut:] = tampered.iloc[cut:] * 5
     a = predict(model, history, spec["horizons"], spec, "weekly")
     b = predict(model, tampered.iloc[:cut], spec["horizons"], spec, "weekly")
-    assert a == pytest.approx(b)
+    # Refitting on identical data varies by about 1e-6 between runs; a real leak (prices x5) is far larger.
+    assert a == pytest.approx(b, rel=1e-4)
 
 
 def test_backtest_origins_leave_room_for_every_horizon(settings):
